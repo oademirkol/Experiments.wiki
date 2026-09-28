@@ -1,8 +1,8 @@
 # Summary
 
-[Back to GitHub Pages](https://github.com/${{ github.repository }})
+[Back to GitHub Pages](https://oademirkol.github.io/Experiments)
 
-Updated: 2026-09-28 18:12 UTC
+Updated: 2026-09-28 18:17 UTC
 
 - Repository page: Daily Experiment
 - Current status: ready
