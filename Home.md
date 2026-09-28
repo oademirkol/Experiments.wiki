@@ -1,11 +1,19 @@
-# Daily Experiment
+# Daily Experiment Wiki
 
-Updated: 2026-09-28 17:58 UTC
+[Open GitHub Pages](https://github.com/${{ github.repository }})
+
+Updated: 2026-09-28 18:12 UTC
+
+## Summary
 
 - Status: ready
 - Value: 42
 
-## Notes
+## Detailed notes
 
 This is a placeholder source file. Replace it with the real data source you want to monitor.
+
+## Related pages
+
+- [Summary](/wiki/Summary)
 
